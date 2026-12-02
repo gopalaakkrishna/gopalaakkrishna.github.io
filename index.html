@@ -405,6 +405,7 @@ html{scroll-behavior:auto}
 .modal[data-ig="growth"] .ig-dot.active{background:#b070b0;border-color:#b070b0}
 .modal[data-ig="yiming"] .ig-dot.active{background:var(--gold);border-color:var(--gold)}
 .modal[data-ig="bobos"] .ig-dot.active{background:var(--gold);border-color:var(--gold)}
+.modal[data-ig="philo"] .ig-dot.active{background:var(--gold);border-color:var(--gold)}
 .modal[data-gallery="podcast"] .ig-dot.active{background:#8af;border-color:#8af}
 .modal[data-gallery="franck"] .ig-dot.active{background:var(--gold);border-color:var(--gold)}
 .ig-out{position:absolute;inset:0;display:none;align-items:flex-end;justify-content:center;text-decoration:none;color:#fff;background:#000;cursor:pointer}
@@ -964,8 +965,13 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 </div></div>
 
-<div class="sh"><div class="sh-t">SOCIAL &amp; CREATOR</div><div class="sh-s">2 projects</div></div>
+<div class="sh"><div class="sh-t">SOCIAL &amp; CREATOR</div><div class="sh-s">3 projects</div></div>
 <div class="row"><div class="row-track">
+<div class="card" role="button" tabindex="0" aria-label="Open The Philosophy Club reels gallery, 4 reels" onclick="openIgModal('philo', 'The Philosophy Club — Reading Club Reels')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('philo', 'The Philosophy Club — Reading Club Reels')}">
+  <div class="card-img collection-cover three"><img src="work/philosophy-club-reel1.jpg" alt="" loading="lazy"><img src="work/philosophy-club-reel2.jpg" alt="" loading="lazy"><img src="work/philosophy-club-reel3.jpg" alt="" loading="lazy"><span class="collection-count">4 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-body"><div class="card-badge b-gold">Social Video · Instagram Reels</div><div class="card-title">The Philosophy Club — Reading Club Reels</div><div class="card-role">Editor</div><div class="card-context">Four reels cut from the New York Philosophy Club’s reading club talks on Aristotle.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
+</div>
+
 <div class="card" onclick="openIgModal('growth', 'Instagram Growth Campaign')">
   <div class="card-img" style="background:url('work/growth-campaign.jpg') center/cover no-repeat #142018;"><div class="card-play"><div class="card-play-c" style="background:rgba(200,100,200,.85)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body"><div class="card-badge b-pink">Social Video · Content Strategy</div><div class="card-title">Instagram Growth Campaign</div><div class="card-role">DOP · Producer · 10.5K → 15.5K Followers · 3M+ Views</div><div class="card-context">A 68-day series, one video a day, revisiting every Thalapathy Vijay film.</div><div style="font-size:0.6875rem;color:#d8a;margin-top:6px;letter-spacing:.06em">▶ Play Reels</div></div>
@@ -1707,9 +1713,10 @@ const IG={
   growth:{r:['DSAG-FkDtAO','DTNFp9JkWT6','DSHszuKDj3n','DR7B0QoDtAA']},
   biryani:{r:['DM_Hi8rR22y']},
   bobos:{r:['DeLnwzkxoLF','De62xXXRaW_']},
-  yiming:{r:['Dc_n8utT8PS','DdrRDk_x4Jc','Dfh8yrgxaR0'],titles:['Syrian Korean Pizza Reel','Kato Sake Works Reel','Dominican Sushi Reel'],credits:['Videographer','Videographer','Videographer']}
+  yiming:{r:['Dc_n8utT8PS','DdrRDk_x4Jc','Dfh8yrgxaR0'],titles:['Syrian Korean Pizza Reel','Kato Sake Works Reel','Dominican Sushi Reel'],credits:['Videographer','Videographer','Videographer'],by:'Yiming Lin'},
+  philo:{r:['Df0EkUXxrg8','DgA0uVPzODW','DgI-rTsTYPf','DgS9Lj_zUQ7'],titles:['Aristotle on Money','Is There a Right Amount of Cheating?','How to Read the Classics','You Can’t Reject Philosophy'],credits:['Editor','Editor','Editor','Editor'],by:'The Philosophy Club'}
 };
-const IX={physio:0, growth:0, biryani:0, yiming:0, bobos:0};
+const IX={physio:0, growth:0, biryani:0, yiming:0, bobos:0, philo:0};
 // Reels with licensed Instagram music: Instagram refuses to play these in an embed, so show a cover + link instead.
 const IG_OFFSITE=new Set(["DTa0jPQk_5b", "DSXYkwgjWQB", "DSAG-FkDtAO", "DTNFp9JkWT6", "DSHszuKDj3n", "DR7B0QoDtAA", "Dc_n8utT8PS", "Dfh8yrgxaR0"]);
 let currentIgKey=null;
@@ -1750,7 +1757,7 @@ function renderModalReel() {
     const ids = IG[k].r;
     const currentId = ids[index];
     if(IG[k].titles){
-      document.getElementById('mT').textContent=IG[k].titles[index]+' — Yiming Lin';
+      document.getElementById('mT').textContent=IG[k].titles[index]+' — '+(IG[k].by||'Yiming Lin');
       document.querySelector('#mBot .m-note').textContent=IG[k].credits[index]+' · Instagram preview';
     }
     
