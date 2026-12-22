@@ -801,6 +801,16 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 /* council fixes 2026-11 */
 .bb-still{position:absolute;inset:0;z-index:2;background:#0b0b0b url('work/hero-still.jpg') center/cover no-repeat;transition:opacity .8s ease;pointer-events:none}
 .bb-still.gone{opacity:0}
+.also-wrap{padding:0 var(--pad) 40px}
+.also{width:100%;display:flex;align-items:center;gap:20px;padding:10px 20px 10px 10px;border:0;border-radius:10px;background:var(--bg2);color:inherit;font:inherit;text-align:left;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.4);transition:background .2s ease}
+.also:hover{background:#242424}
+.also img{width:96px;height:54px;object-fit:cover;border-radius:6px;flex:none}
+.also-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;font-size:.8125rem;color:#b3b3b3}
+.also-t b{font-size:.9375rem;color:#fff}
+.also-n{font-size:.75rem;color:#b3b3b3;white-space:nowrap}
+.also-n b{color:#fff;font-size:.875rem}
+.also-p{font-size:.6875rem;color:var(--gold);letter-spacing:.06em;white-space:nowrap}
+@media(max-width:768px){.also{flex-wrap:wrap;gap:8px 14px;padding:12px}.also-t{flex:1 1 calc(100% - 112px)}.also-p{margin-left:auto}}
 .hb-short{display:none}
 @media(max-width:768px){
   .hire-btn{display:inline-block;padding:5px 10px;font-size:.6rem;letter-spacing:.1em;margin-left:6px}
@@ -871,6 +881,11 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   </div>
 </div>
 
+<div class="card" role="button" tabindex="0" aria-label="Open The Philosophy Club reels gallery, 2 reels" onclick="openIgModal('philo', 'The Philosophy Club — Reels')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('philo', 'The Philosophy Club — Reels')}">
+  <div class="card-img collection-cover"><img src="work/philosophy-club-occult.jpg" alt="" loading="lazy"><img src="work/philosophy-club-banned-book.jpg" alt="" loading="lazy"><span class="collection-count" style="top:auto;bottom:10px">2 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-body"><div class="card-badge b-gold">Social Video · Instagram Reels</div><div class="card-title">The Philosophy Club — Reels</div><div class="card-role">Editor</div><div class="card-context">Two reels with Justin Sledge of Esoterica: is science an occult practice, and what was the first banned book?</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
+</div>
+
 <div class="card" role="button" tabindex="0" aria-label="Open Dr. Philipp Franck patient education reels gallery, 3 reels" onclick="openClipGallery('franck')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openClipGallery('franck')}">
   <div class="card-img collection-cover three"><img src="work/franck-reel1.jpg" alt="" loading="lazy"><img src="work/franck-reel2.jpg" alt="" loading="lazy"><img src="work/franck-reel3.jpg" alt="" loading="lazy"><span class="collection-count">3 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body"><div class="card-badge b-gold">Branded Content · Clinic Reels</div><div class="card-title">Dr. Philipp Franck — Patient Education Reels</div><div class="card-role">Director · Producer · Editor · Interviewer</div><div class="card-context">Three interview reels for a plastic surgeon: natural rhinoplasty, recommendations and the first consultation.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
@@ -888,10 +903,6 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   </div>
 </div>
 
-<div class="card" onclick="openIgModal('physio', 'PhysioRX Campaign')">
-  <div class="card-img" style="background:url('work/physiorx-campaign.jpg') center/cover no-repeat #201810;"><div class="card-play"><div class="card-play-c" style="background:rgba(197,164,78,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
-  <div class="card-body"><div class="card-badge b-gold">Branded Content · Instagram Reels</div><div class="card-title">PhysioRX Campaign</div><div class="card-role">Producer · Director · Editor</div><div class="card-context">Educational reels for a New York physical therapy clinic, from concept to final edit.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Play Reels</div></div>
-</div>
 
 
 </div></div>
@@ -899,6 +910,11 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 <!-- More Work -->
 <div class="sh"><div class="sh-t">MORE WORK</div></div>
 <div class="row"><div class="row-track">
+<div class="card" onclick="openIgModal('physio', 'PhysioRX Campaign')">
+  <div class="card-img" style="background:url('work/physiorx-campaign.jpg') center/cover no-repeat #201810;"><div class="card-play"><div class="card-play-c" style="background:rgba(197,164,78,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-body"><div class="card-badge b-gold">Branded Content · Instagram Reels</div><div class="card-title">PhysioRX Campaign</div><div class="card-role">Producer · Director · Editor</div><div class="card-context">Educational reels for a New York physical therapy clinic, from concept to final edit.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Play Reels</div></div>
+</div>
+
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/mOOkPWhkPbE?autoplay=1&rel=0','NYC Strangest Outbreak','youtube','https://www.youtube.com/watch?v=mOOkPWhkPbE')"><div class="card-img" style="background:url('https://img.youtube.com/vi/mOOkPWhkPbE/maxresdefault.jpg') center/cover no-repeat #181828;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div><div class="card-body"><div class="card-badge b-blue">Narrative · Mockumentary</div><div class="card-title">Investigating NYC's Strangest Outbreak</div><div class="card-role">Producer · Production Manager</div><div class="card-context">A mockumentary: Percy Picklesworth investigates a strange outbreak across New York.</div><div class="card-btns"><button class="cb cb-w"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg> Watch Film</button></div></div></div>
 
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/o7rM0fg1yyo?autoplay=1&rel=0','AERIAL - A Different Kind of Close (Official Music Video)','youtube','https://www.youtube.com/watch?v=o7rM0fg1yyo')"><div class="card-img" style="background:url('https://img.youtube.com/vi/o7rM0fg1yyo/maxresdefault.jpg') center/cover no-repeat #1c1024;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div><div class="card-body"><div class="card-badge b-pink">Music Video</div><div class="card-title">AERIAL - A Different Kind of Close</div><div class="card-role">Production Manager</div><div class="card-context">Official music video for AERIAL’s “A Different Kind of Close.”</div><div class="card-btns"><button class="cb cb-w" onclick="event.stopPropagation(); play('https://www.youtube-nocookie.com/embed/o7rM0fg1yyo?autoplay=1&rel=0','AERIAL - A Different Kind of Close (Official Music Video)','youtube','https://www.youtube.com/watch?v=o7rM0fg1yyo')"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg> Watch Video</button></div></div></div>
@@ -908,10 +924,6 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   <div class="card-body"><div class="card-badge b-gold">Branded Content · Instagram Reels</div><div class="card-title">Bobo’s Crab Shack — Social Reels</div><div class="card-role">Producer · Videographer · Editor</div><div class="card-context">Two social reels for Bobo’s Crab Shack in the Bronx.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
 </div>
 
-<div class="card" onclick="openIgModal('growth', 'Instagram Growth Campaign')">
-  <div class="card-img" style="background:url('work/growth-campaign.jpg') center/cover no-repeat #142018;"><div class="card-play"><div class="card-play-c" style="background:rgba(200,100,200,.85)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
-  <div class="card-body"><div class="card-badge b-pink">Social Video · Content Strategy</div><div class="card-title">Instagram Growth Campaign</div><div class="card-role">DOP · Producer · 10.5K → 15.5K Followers · 3M+ Views</div><div class="card-context">A 68-day series, one video a day, revisiting every Thalapathy Vijay film.</div><div style="font-size:0.6875rem;color:#d8a;margin-top:6px;letter-spacing:.06em">▶ Play Reels</div></div>
-</div>
 </div></div>
 
 </div><!-- /homeRows -->
@@ -965,26 +977,18 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 </div></div>
 
-<div class="sh"><div class="sh-t">SOCIAL &amp; CREATOR</div><div class="sh-s">3 projects</div></div>
+<div class="sh"><div class="sh-t">CREATOR &amp; MUSIC VIDEO</div><div class="sh-s">3 projects</div></div>
 <div class="row"><div class="row-track">
-<div class="card" role="button" tabindex="0" aria-label="Open The Philosophy Club reels gallery, 4 reels" onclick="openIgModal('philo', 'The Philosophy Club — Reading Club Reels')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('philo', 'The Philosophy Club — Reading Club Reels')}">
-  <div class="card-img collection-cover three"><img src="work/philosophy-club-reel1.jpg" alt="" loading="lazy"><img src="work/philosophy-club-reel2.jpg" alt="" loading="lazy"><img src="work/philosophy-club-reel3.jpg" alt="" loading="lazy"><span class="collection-count">4 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
-  <div class="card-body"><div class="card-badge b-gold">Social Video · Instagram Reels</div><div class="card-title">The Philosophy Club — Reading Club Reels</div><div class="card-role">Editor</div><div class="card-context">Four reels cut from the New York Philosophy Club’s reading club talks on Aristotle.</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
-</div>
-
-<div class="card" onclick="openIgModal('growth', 'Instagram Growth Campaign')">
-  <div class="card-img" style="background:url('work/growth-campaign.jpg') center/cover no-repeat #142018;"><div class="card-play"><div class="card-play-c" style="background:rgba(200,100,200,.85)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
-  <div class="card-body"><div class="card-badge b-pink">Social Video · Content Strategy</div><div class="card-title">Instagram Growth Campaign</div><div class="card-role">DOP · Producer · 10.5K → 15.5K Followers · 3M+ Views</div><div class="card-context">A 68-day series, one video a day, revisiting every Thalapathy Vijay film.</div><div style="font-size:0.6875rem;color:#d8a;margin-top:6px;letter-spacing:.06em">▶ Play Reels</div></div>
+<div class="card" role="button" tabindex="0" aria-label="Open The Philosophy Club reels gallery, 2 reels" onclick="openIgModal('philo', 'The Philosophy Club — Reels')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('philo', 'The Philosophy Club — Reels')}">
+  <div class="card-img collection-cover"><img src="work/philosophy-club-occult.jpg" alt="" loading="lazy"><img src="work/philosophy-club-banned-book.jpg" alt="" loading="lazy"><span class="collection-count" style="top:auto;bottom:10px">2 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-body"><div class="card-badge b-gold">Social Video · Instagram Reels</div><div class="card-title">The Philosophy Club — Reels</div><div class="card-role">Editor</div><div class="card-context">Two reels with Justin Sledge of Esoterica: is science an occult practice, and what was the first banned book?</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
 </div>
 
 <div class="card" role="button" tabindex="0" aria-label="Open Yiming Lin food reels gallery, 3 reels" onclick="openIgModal('yiming', 'Yiming Lin — Food Creator')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('yiming', 'Yiming Lin — Food Creator')}">
   <div class="card-img collection-cover three"><img src="work/falafel-pizza-reel.jpg" alt="" loading="lazy"><img src="work/kato-sake-reel.jpg" alt="" loading="lazy"><img src="work/mama-sushi-reel.jpg" alt="" loading="lazy"><span class="collection-count">3 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body"><div class="card-badge b-gold">Creator Content · Instagram Reels</div><div class="card-title">Yiming Lin — Food Creator</div><div class="card-role">Videographer</div><div class="card-context">Syrian Korean Pizza · Kato Sake Works · Mama Sushi</div><div style="font-size:0.6875rem;color:var(--gold);margin-top:6px;letter-spacing:.06em">▶ Browse Reels</div></div>
 </div>
-</div></div>
 
-<div class="sh"><div class="sh-t">MUSIC VIDEO &amp; PODCAST</div><div class="sh-s">2 projects</div></div>
-<div class="row"><div class="row-track">
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/o7rM0fg1yyo?autoplay=1&rel=0','AERIAL - A Different Kind of Close (Official Music Video)','youtube','https://www.youtube.com/watch?v=o7rM0fg1yyo')">
   <div class="card-img" style="background:url('https://img.youtube.com/vi/o7rM0fg1yyo/maxresdefault.jpg') center/cover no-repeat #1c1024;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body">
@@ -996,13 +1000,14 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
     </div>
   </div>
 </div>
-
-<div class="card" role="button" tabindex="0" aria-label="Open Omniscient podcast clips gallery, 3 clips" onclick="openPodcastGallery()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPodcastGallery()}">
-  <div class="card-img collection-cover three"><img src="work/omniscient-clip1.jpg" alt="" loading="lazy"><img src="work/omniscient-clip2.jpg" alt="" loading="lazy"><img src="work/omniscient-clip3.jpg" alt="" loading="lazy"><span class="collection-count">3 clips</span><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
-  <div class="card-body"><div class="card-badge b-blue">Podcast · Video Gallery</div><div class="card-title">Omniscient — Podcast Clips</div><div class="card-role">Editor · Short-Form Repurposing</div><div class="card-context">Three clips: two vertical cuts and one landscape edit.</div><div style="font-size:0.6875rem;color:#8af;margin-top:6px;letter-spacing:.06em">▶ Browse Clips</div></div>
-</div>
 </div></div>
 
+<div class="also-wrap"><button type="button" class="also" onclick="openIgModal('growth', '68 Reels: a Thalapathy Vijay series')">
+  <img src="work/growth-campaign.jpg" alt="" loading="lazy">
+  <span class="also-t"><b>68 Reels in 68 Days</b><span>One video a day on every Thalapathy Vijay film. Producer · DOP</span></span>
+  <span class="also-n"><b>10.5K → 15.5K</b> followers</span><span class="also-n"><b>3M+</b> views</span>
+  <span class="also-p">▶ Play reels</span>
+</button></div>
 
 </div><!-- /s-film -->
 
@@ -1261,12 +1266,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
     </div>
 
 <div class="sec-part" id="production-docs"><div class="sh"><div class="sh-t">PRODUCTION BINDER</div><div class="sh-s">Full production management documentation</div></div><div class="sh-desc">Every production Gopal runs comes with a complete binder. These documents reflect hands-on line producing experience across short films, branded content, and documentary work.</div><div class="b-grid">
-  <div class="b-card" onclick="play('https://docs.google.com/spreadsheets/d/1s3sr01TfIMs0OF90rJKlZA52MqXMso9Ss9MaErLr5L4/preview', 'Production Call Sheet', 'doc', 'https://docs.google.com/spreadsheets/d/1s3sr01TfIMs0OF90rJKlZA52MqXMso9Ss9MaErLr5L4/edit?usp=drive_link')">
-    <div class="b-icon">📋</div>
-    <div class="b-title">Call Sheets</div>
-    <div class="b-desc">Day-of crew & talent schedules, locations, contact lists, and timing breakdowns.</div>
-    <div class="card-ext"><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Preview call sheet</div>
-  </div>
+  
   <div class="b-card" onclick="playDocGroup('shotLists')">
     <div class="b-icon">🎯</div>
     <div class="b-title">Shot Lists</div>
@@ -1550,28 +1550,21 @@ function playVideo(src, poster, title, vertical, href){
   vid.play().catch(()=>{});   /* autoplay may be refused; controls are there */
 }
 
-const PODCAST_CLIPS=[
-  {title:'“Is It Just Zapier?”',src:'work/omniscient-clip1.mp4',poster:'work/omniscient-clip1-poster.jpg',vertical:true,href:'https://drive.google.com/file/d/1Xq_SufppaF0YyIWomXTBvCqZM31d9lzI/view?usp=drive_link'},
-  {title:'“He Writes His Novels By Hand”',src:'work/omniscient-clip2.mp4',poster:'work/omniscient-clip2-poster.jpg',vertical:true,href:'https://drive.google.com/file/d/1uI2l60fueQmbOhxX3mokat-af_cDp3T7/view?usp=drive_link'},
-  {title:'“Left Behind”',src:'work/omniscient-clip3.mp4',poster:'work/omniscient-clip3-poster.jpg',vertical:false,href:'https://drive.google.com/file/d/1wYbrS6Aq6U8JMVggqzFHarHt-SL_VxNq/view?usp=drive_link'}
-];
 const FRANCK_REELS=[
   {title:'Natural Rhinoplasty',src:'work/franck-reel1.mp4',poster:'work/franck-reel1-poster.jpg',vertical:true,href:'https://drive.google.com/file/d/1h2R5MT5X7HZFX4K9Dc_dM61UKD6k2pHB/view'},
   {title:'Recommendations',src:'work/franck-reel2.mp4',poster:'work/franck-reel2-poster.jpg',vertical:true,href:'https://drive.google.com/file/d/1wYfTwzEeqVRoqT_03ylTJjAvnu4SWaRc/view'},
   {title:'First Consultation',src:'work/franck-reel3.mp4',poster:'work/franck-reel3-poster.jpg',vertical:true,href:'https://drive.google.com/file/d/187onsk8wEkMHDn43eVYjTwSKykZaQodV/view'}
 ];
 const CLIP_GALLERIES={
-  podcast:{clips:PODCAST_CLIPS,suffix:' — Omniscient',unit:'Clip',credit:'Editor · Short-Form Repurposing',label:'podcast clip'},
   franck:{clips:FRANCK_REELS,suffix:' — Dr. Philipp Franck',unit:'Reel',credit:'Director · Producer · Editor · Interviewer',label:'reel'}
 };
-let currentClipGallery='podcast', currentClipIndex=0;
+let currentClipGallery='franck', currentClipIndex=0;
 
 function openClipGallery(key){
   currentClipGallery=key;
   currentClipIndex=0;
   renderClip();
 }
-function openPodcastGallery(){ openClipGallery('podcast'); }
 
 function renderClip(){
   const g=CLIP_GALLERIES[currentClipGallery], clip=g.clips[currentClipIndex], last=g.clips.length-1;
@@ -1688,6 +1681,8 @@ function gotoGallery(index) {
 }
 
 function xPlay(){
+  /* start clean: the next item must not inherit this one's credit line or hidden link */
+  document.querySelector('#mBot .m-note').textContent='In-page preview'; document.getElementById('mL').style.display='';
   const m=document.getElementById('modal');
   m.classList.remove('open','portrait','document','image-view','social-view');
   m.removeAttribute('data-ig');
@@ -1709,12 +1704,12 @@ function xPlay(){
 }
 
 const IG={
-  physio:{r:['DVoKY8ejDLV','DVbMAuxjM9c','DTa0jPQk_5b','DQ5RmrSjfze','DRPdSZVDRBZ','DSXYkwgjWQB']},
+  physio:{r:['DVoKY8ejDLV','DVbMAuxjM9c','DQ5RmrSjfze']},
   growth:{r:['DSAG-FkDtAO','DTNFp9JkWT6','DSHszuKDj3n','DR7B0QoDtAA']},
   biryani:{r:['DM_Hi8rR22y']},
   bobos:{r:['DeLnwzkxoLF','De62xXXRaW_']},
   yiming:{r:['Dc_n8utT8PS','DdrRDk_x4Jc','Dfh8yrgxaR0'],titles:['Syrian Korean Pizza Reel','Kato Sake Works Reel','Dominican Sushi Reel'],credits:['Videographer','Videographer','Videographer'],by:'Yiming Lin'},
-  philo:{r:['Df0EkUXxrg8','DgA0uVPzODW','DgI-rTsTYPf','DgS9Lj_zUQ7'],titles:['Aristotle on Money','Is There a Right Amount of Cheating?','How to Read the Classics','You Can’t Reject Philosophy'],credits:['Editor','Editor','Editor','Editor'],by:'The Philosophy Club'}
+  philo:{r:['DhGWSi1zq-l','Dg-5s6kRYT0'],titles:['Is Science an Occult Practice?','What Was the First Banned Book?'],credits:['Editor','Editor'],by:'The Philosophy Club'}
 };
 const IX={physio:0, growth:0, biryani:0, yiming:0, bobos:0, philo:0};
 // Reels with licensed Instagram music: Instagram refuses to play these in an embed, so show a cover + link instead.
