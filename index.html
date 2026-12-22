@@ -1245,13 +1245,13 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
     
   </div>
   <div class="t-cards" id="wG">
-    <div class="t-card" data-c="narrative" onclick="play('https://drive.google.com/file/d/1zv3OaxJj4_rPRvQ55Kz9C-i6CJOuTEPa/preview', '“Boundaries” — Screenplay', 'doc', 'https://drive.google.com/file/d/1zv3OaxJj4_rPRvQ55Kz9C-i6CJOuTEPa/view?usp=drive_link')" role="button" tabindex="0">
+    <div class="t-card" data-c="narrative" onclick="play('work/docs/view.html?d=boundaries', '“Boundaries” — Screenplay', 'doc', 'work/docs/view.html?d=boundaries')" role="button" tabindex="0">
       <div class="tc-cat">Narrative · Screenplay</div>
       <div class="tc-title">“Boundaries” — Screenplay</div>
       <div class="tc-desc">Original screenplay for Boundaries, the short film Gopal wrote, directed, produced and edited.</div>
       <div class="tc-preview">Preview document <span>→</span></div>
     </div>
-    <div class="t-card" data-c="narrative" onclick="play('https://drive.google.com/file/d/1-6gvu0nty7wIdF_3FO3j3wl3I6ueM14o/preview', '“Cadence” — Screenplay', 'doc', 'https://drive.google.com/file/d/1-6gvu0nty7wIdF_3FO3j3wl3I6ueM14o/view?usp=drive_link')" role="button" tabindex="0">
+    <div class="t-card" data-c="narrative" onclick="play('work/docs/view.html?d=cadence', '“Cadence” — Screenplay', 'doc', 'work/docs/view.html?d=cadence')" role="button" tabindex="0">
       <div class="tc-cat">Narrative · Screenplay</div>
       <div class="tc-title">“Cadence” — Screenplay</div>
       <div class="tc-desc">Original narrative screenplay.</div>
@@ -1267,6 +1267,12 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 
 <div class="sec-part" id="production-docs"><div class="sh"><div class="sh-t">PRODUCTION BINDER</div><div class="sh-s">Full production management documentation</div></div><div class="sh-desc">Every production Gopal runs comes with a complete binder. These documents reflect hands-on line producing experience across short films, branded content, and documentary work.</div><div class="b-grid">
   
+  <div class="b-card" onclick="playDocGroup('callSheets')">
+    <div class="b-icon">📋</div>
+    <div class="b-title">Call Sheets</div>
+    <div class="b-desc">Day-of crew & talent schedules, locations, contact lists, and timing breakdowns.</div>
+    <div class="card-ext"><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Preview call sheets</div>
+  </div>
   <div class="b-card" onclick="playDocGroup('shotLists')">
     <div class="b-icon">🎯</div>
     <div class="b-title">Shot Lists</div>
@@ -1811,6 +1817,13 @@ function gotoReel(index) {
 
 /* Document Multi-Files Swapping Logic */
 const DOC_GROUPS = {
+  /* sample pages hosted with the site */
+  callSheets: {
+    items: [
+      { name: "The Cape Youth", preview: "work/docs/view.html?d=call-cape-youth", edit: "work/docs/view.html?d=call-cape-youth" },
+      { name: "The Void", preview: "work/docs/view.html?d=call-the-void", edit: "work/docs/view.html?d=call-the-void" }
+    ]
+  },
   shotLists: {
     items: [
       {
@@ -1853,8 +1866,8 @@ const DOC_GROUPS = {
     items: [
       {
         name: "APBITV",
-        preview: "https://drive.google.com/embeddedfolderview?id=1gvZPcYqGYxAxoXLsQL8C0eRApF66u8-5#grid",
-        edit: "https://drive.google.com/drive/folders/1gvZPcYqGYxAxoXLsQL8C0eRApF66u8-5?usp=drive_link"
+        preview: "work/docs/view.html?d=breakdowns",
+        edit: "work/docs/view.html?d=breakdowns"
       }
     ]
   },

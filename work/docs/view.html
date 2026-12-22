@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Document preview</title>
+<style>body{margin:0;background:#1a1a1a;color:#b3b3b3;font:13px/1.5 system-ui,sans-serif}main{max-width:1000px;margin:0 auto;padding:12px}img{display:block;width:100%;height:auto;background:#fff;margin:0 0 12px;border-radius:3px}p{margin:4px 0 12px}</style></head>
+<body><main id="m"></main><script>
+var D={
+  boundaries:{t:'Boundaries screenplay',p:'boundaries-',n:11,w:1200,h:1552},
+  cadence:{t:'Cadence screenplay',p:'cadence-',n:6,w:1200,h:1552},
+  breakdowns:{t:'A Park Bench in The Void script breakdown',p:'breakdown-',n:9,w:1200,h:1552},
+  'call-cape-youth':{t:'The Cape Youth call sheet',f:'call-sheet-cape-youth.jpg',w:1561,h:1983,note:'Private contact details are covered.'},
+  'call-the-void':{t:'A Park Bench in The Void call sheet',f:'call-sheet-the-void.jpg',w:1561,h:1638,note:'Private contact details are covered.'}
+};
+var d=D[new URLSearchParams(location.search).get('d')],m=document.getElementById('m');
+if(!d){m.textContent='Document not found.'}else{
+  document.title=d.t;
+  if(d.note){var q=document.createElement('p');q.textContent=d.note;m.appendChild(q)}
+  for(var i=1;i<=(d.n||1);i++){var g=new Image(d.w,d.h);if(i>2)g.loading='lazy';g.alt=d.t+(d.n?', page '+i+' of '+d.n:'');g.src=d.f||d.p+('0'+i).slice(-2)+'.webp';m.appendChild(g)}
+}
+</script></body></html>
