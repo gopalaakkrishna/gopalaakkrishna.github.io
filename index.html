@@ -817,6 +817,23 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   .hb-long{display:none}.hb-short{display:inline}
   .row-hint{display:none}
 }
+/* polish 2026-12 */
+h2.sh-t{margin:0;font-weight:400;line-height:inherit}
+.nm-s{display:none}
+@media(min-width:900px){.row-track .card{flex:1 0 var(--card-w);max-width:none}}
+@media(max-width:480px){
+  .nav-menu .nm[data-s="home"]{display:none}
+  .nav-menu .nm{padding:6px 8px}
+  .nav-menu::after{display:none}
+  .nm-l{display:none}.nm-s{display:inline}
+  .k-dot{display:none}
+  .bb-pill{display:block;white-space:normal;flex-shrink:1;line-height:1.4;border-radius:16px}
+  .home-rows{margin-top:-16px}
+  .bb-kicker{gap:2px 10px}
+  .billboard{height:auto;min-height:80vh;max-height:none;display:flex;align-items:flex-end}
+  .billboard-info{position:relative;left:auto;bottom:auto;margin:0 var(--pad) 48px;padding-top:88px;max-height:none;overflow:visible}
+}
+@media(max-width:350px){.nm-xs{display:none}.bb-kicker::before{display:none}}
 </style>
 </head>
 <body>
@@ -828,8 +845,8 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   </a>
   <div class="nav-menu" id="navMenu">
     <a class="nm on" data-s="home" href="#home">Home</a>
-    <a class="nm" data-s="film" href="#film">Film & Video</a>
-    <a class="nm" data-s="photo" href="#photo">Photography</a>
+    <a class="nm" data-s="film" href="#film">Film<span class="nm-xs"> & Video</span></a>
+    <a class="nm" data-s="photo" href="#photo"><span class="nm-l">Photography</span><span class="nm-s">Photos</span></a>
     <button class="nm mobile-browse" id="browseBtn" aria-expanded="false" aria-controls="browseDropdown" onclick="toggleBrowse(event)">Browse ▾</button>
     
     <a class="nm desktop-only" data-s="writing" href="#writing">Writing &amp; Docs</a>
@@ -849,7 +866,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 
 <main id="main" tabindex="-1">
-<div class="billboard" id="billboard"><div class="billboard-vid"><div class="bb-still" id="bbStill" aria-hidden="true"></div><iframe id="bbReel" src="https://player.vimeo.com/video/1031440535?autoplay=1&muted=1&loop=1&background=1" title="Showreel background video" aria-hidden="true" tabindex="-1" allow="autoplay;fullscreen" allowfullscreen></iframe></div><div class="billboard-mask"></div><div class="billboard-info"><div class="bb-kicker"><span>Producer · Director · Editor ·</span><span style="white-space:nowrap">New York</span></div><h1 class="bb-title">CONCEPT THROUGH FINAL CUT.</h1>
+<div class="billboard" id="billboard"><div class="billboard-vid"><div class="bb-still" id="bbStill" aria-hidden="true"></div><iframe id="bbReel" src="https://player.vimeo.com/video/1031440535?autoplay=1&muted=1&loop=1&background=1" title="Showreel background video" aria-hidden="true" tabindex="-1" allow="autoplay;fullscreen" allowfullscreen></iframe></div><div class="billboard-mask"></div><div class="billboard-info"><div class="bb-kicker"><span>Producer · Director · Editor<span class="k-dot"> ·</span></span><span style="white-space:nowrap">New York</span></div><h1 class="bb-title">CONCEPT THROUGH FINAL CUT.</h1>
 
 <p class="bb-desc">Gopal makes documentary and branded video, from the first idea to the final export. He produces, directs and edits, so the person planning the shoot is the one cutting it.</p><div class="bb-actions"><button class="btn-w" onclick="play('https://player.vimeo.com/video/1031440535?autoplay=1','Showreel — Gopala Krishna','vimeo','https://vimeo.com/1031440535')"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg> Play Showreel</button><a class="btn-g" href="#film"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg> More Work</a></div>
 
@@ -865,7 +882,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 
 <!-- Featured Work -->
 <div class="row-hint">swipe to explore →</div>
-<div class="sh" style="padding-top:24px"><div class="sh-t">FEATURED WORK</div></div>
+<div class="sh" style="padding-top:24px"><h2 class="sh-t">FEATURED WORK</h2></div>
 <div class="row"><div class="row-track">
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/SQmqA1WDet8?autoplay=1&rel=0','Boundaries — Full Film','youtube','https://www.youtube.com/watch?v=SQmqA1WDet8')">
   <div class="card-img" style="background:url('https://img.youtube.com/vi/SQmqA1WDet8/maxresdefault.jpg') center/cover no-repeat #1a1420;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
@@ -892,7 +909,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 
 <div class="card" onclick="play('https://player.vimeo.com/video/1146722977?autoplay=1','The Story of a Superfan','vimeo','https://vimeo.com/1146722977')">
-  <div class="card-img" style="background:url('https://vumbnail.com/1146722977.jpg') center/cover no-repeat, linear-gradient(135deg, #18281a, #101a14);"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-img" style="background:url('https://vumbnail.com/1146722977.jpg') center/auto 136% no-repeat, linear-gradient(135deg, #18281a, #101a14);"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body">
     <div class="card-badge b-blue">Short Documentary</div>
     <div class="card-title">The Story of a Superfan</div>
@@ -908,7 +925,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div></div>
 
 <!-- More Work -->
-<div class="sh"><div class="sh-t">MORE WORK</div></div>
+<div class="sh"><h2 class="sh-t">MORE WORK</h2></div>
 <div class="row"><div class="row-track">
 <div class="card" onclick="openIgModal('physio', 'PhysioRX Campaign')">
   <div class="card-img" style="background:url('work/physiorx-campaign.jpg') center/cover no-repeat #201810;"><div class="card-play"><div class="card-play-c" style="background:rgba(197,164,78,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
@@ -929,7 +946,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div><!-- /homeRows -->
 
 <div class="sec" id="s-film">
-<div class="sh"><div class="sh-t">FILMS</div><div class="sh-s">3 projects</div></div>
+<div class="sh"><h2 class="sh-t">FILMS</h2><div class="sh-s">3 projects</div></div>
 <div class="row"><div class="row-track">
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/SQmqA1WDet8?autoplay=1&rel=0','Boundaries — Full Film','youtube','https://www.youtube.com/watch?v=SQmqA1WDet8')">
   <div class="card-img" style="background:url('https://img.youtube.com/vi/SQmqA1WDet8/maxresdefault.jpg') center/cover no-repeat #1a1420;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
@@ -947,7 +964,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 <div class="card" onclick="play('https://www.youtube-nocookie.com/embed/mOOkPWhkPbE?autoplay=1&rel=0','NYC Strangest Outbreak','youtube','https://www.youtube.com/watch?v=mOOkPWhkPbE')"><div class="card-img" style="background:url('https://img.youtube.com/vi/mOOkPWhkPbE/maxresdefault.jpg') center/cover no-repeat #181828;"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div><div class="card-body"><div class="card-badge b-blue">Narrative · Mockumentary</div><div class="card-title">Investigating NYC's Strangest Outbreak</div><div class="card-role">Producer · Production Manager</div><div class="card-context">A mockumentary: Percy Picklesworth investigates a strange outbreak across New York.</div><div class="card-btns"><button class="cb cb-w"><svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg> Watch Film</button></div></div></div>
 
 <div class="card" onclick="play('https://player.vimeo.com/video/1146722977?autoplay=1','The Story of a Superfan','vimeo','https://vimeo.com/1146722977')">
-  <div class="card-img" style="background:url('https://vumbnail.com/1146722977.jpg') center/cover no-repeat, linear-gradient(135deg, #18281a, #101a14);"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
+  <div class="card-img" style="background:url('https://vumbnail.com/1146722977.jpg') center/auto 136% no-repeat, linear-gradient(135deg, #18281a, #101a14);"><div class="card-play"><div class="card-play-c"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
   <div class="card-body">
     <div class="card-badge b-blue">Short Documentary</div>
     <div class="card-title">The Story of a Superfan</div>
@@ -959,7 +976,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 </div></div>
 
-<div class="sh"><div class="sh-t">BRANDED CONTENT</div><div class="sh-s">3 projects</div></div>
+<div class="sh"><h2 class="sh-t">BRANDED CONTENT</h2><div class="sh-s">3 projects</div></div>
 <div class="row"><div class="row-track">
 <div class="card" role="button" tabindex="0" aria-label="Open Dr. Philipp Franck patient education reels gallery, 3 reels" onclick="openClipGallery('franck')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openClipGallery('franck')}">
   <div class="card-img collection-cover three"><img src="work/franck-reel1.jpg" alt="" loading="lazy"><img src="work/franck-reel2.jpg" alt="" loading="lazy"><img src="work/franck-reel3.jpg" alt="" loading="lazy"><span class="collection-count">3 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
@@ -977,7 +994,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 </div></div>
 
-<div class="sh"><div class="sh-t">CREATOR &amp; MUSIC VIDEO</div><div class="sh-s">3 projects</div></div>
+<div class="sh"><h2 class="sh-t">CREATOR &amp; MUSIC VIDEO</h2><div class="sh-s">3 projects</div></div>
 <div class="row"><div class="row-track">
 <div class="card" role="button" tabindex="0" aria-label="Open The Philosophy Club reels gallery, 2 reels" onclick="openIgModal('philo', 'The Philosophy Club — Reels')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openIgModal('philo', 'The Philosophy Club — Reels')}">
   <div class="card-img collection-cover"><img src="work/philosophy-club-occult.jpg" alt="" loading="lazy"><img src="work/philosophy-club-banned-book.jpg" alt="" loading="lazy"><span class="collection-count" style="top:auto;bottom:10px">2 reels</span><div class="card-play"><div class="card-play-c" style="background:rgba(224,151,73,.9)"><svg viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19"/></svg></div></div></div>
@@ -1014,7 +1031,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 <!-- UPDATE: Photography Gallery Section -->
 <div class="sec" id="s-photo">
   <div class="sh">
-    <div class="sh-t">PHOTOGRAPHY</div>
+    <h2 class="sh-t">PHOTOGRAPHY</h2>
     <div class="sh-s">Travel · Portraits · Sports · Design <a href="https://www.cosmos.so/gopalakkrishna" style="color:var(--gold); margin-left:8px; text-decoration:underline;">↗ View Cosmos Board</a></div>
   </div>
   <div class="fbar" id="pF">
@@ -1186,7 +1203,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 </div>
 
 <div class="sec" id="s-social">
-  <div class="sh"><div class="sh-t">SOCIAL POSTS</div><div class="sh-s">Instagram · Carousels · Ad Creatives · Posters · Strategy</div></div>
+  <div class="sh"><h2 class="sh-t">SOCIAL POSTS</h2><div class="sh-s">Instagram · Carousels · Ad Creatives · Posters · Strategy</div></div>
   <div class="fbar" id="spF">
     <button class="fb on" onclick="fil('sp','all',this)">All</button>
     <button class="fb" onclick="fil('sp','carousel',this)">Carousels</button>
@@ -1235,7 +1252,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
 
 <div class="sec" id="s-writing">
   <div class="sh">
-    <div class="sh-t">WRITING</div>
+    <h2 class="sh-t">WRITING</h2>
     <div class="sh-s">Screenplays · Spec Scripts</div>
   </div>
   <div class="fbar" id="wF">
@@ -1265,7 +1282,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
     </div>
     </div>
 
-<div class="sec-part" id="production-docs"><div class="sh"><div class="sh-t">PRODUCTION BINDER</div><div class="sh-s">Full production management documentation</div></div><div class="sh-desc">Every production Gopal runs comes with a complete binder. These documents reflect hands-on line producing experience across short films, branded content, and documentary work.</div><div class="b-grid">
+<div class="sec-part" id="production-docs"><div class="sh"><h2 class="sh-t">PRODUCTION BINDER</h2><div class="sh-s">Full production management documentation</div></div><div class="sh-desc">Every production Gopal runs comes with a complete binder. These documents reflect hands-on line producing experience across short films, branded content, and documentary work.</div><div class="b-grid">
   
   <div class="b-card" onclick="playDocGroup('callSheets')">
     <div class="b-icon">📋</div>
@@ -1288,7 +1305,7 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   <div class="b-card" onclick="playDocGroup('locationScouts')">
     <div class="b-icon">📍</div>
     <div class="b-title">Location Scouts</div>
-    <div class="b-desc">The Cape Youth & The Void — location references, scouts, and logistics documentation.</div>
+    <div class="b-desc">The Cape Youth and A Park Bench in The Void: location references, scouts and logistics.</div>
     <div class="card-ext"><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Preview folders here</div>
   </div>
   <div class="b-card" onclick="play('https://docs.google.com/spreadsheets/d/1u91ZM4sjwvbXvcJHy6dn_wD1-0bfuvMD3iypwQd5Ovg/preview', 'Production Budget', 'doc', 'https://docs.google.com/spreadsheets/d/1u91ZM4sjwvbXvcJHy6dn_wD1-0bfuvMD3iypwQd5Ovg/edit?usp=drive_link')">
@@ -1300,20 +1317,20 @@ html.rc-on{--rc-rec:#ff4436;--rc-line:#34312c;--rc-panel:#171615;--rc-mono:"IBM 
   <div class="b-card" onclick="playDocGroup('releaseForms')">
     <div class="b-icon">📝</div>
     <div class="b-title">Release Forms</div>
-    <div class="b-desc">APBITV and The Cape Youth — talent, location, and crew release documentation.</div>
+    <div class="b-desc">A Park Bench in The Void and The Cape Youth: talent, location and crew release forms.</div>
     <div class="card-ext"><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Preview release forms</div>
   </div>
   <div class="b-card" onclick="playDocGroup('scriptBreakdowns')">
     <div class="b-icon">🎬</div>
     <div class="b-title">Script Breakdowns</div>
-    <div class="b-desc">APBITV — scene-by-scene production elements, cast, props, wardrobe, and FX.</div>
+    <div class="b-desc">A Park Bench in The Void, scene by scene: cast, props, wardrobe and FX.</div>
     <div class="card-ext"><svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg> Preview project folder</div>
   </div></div></div>
 </div>
 
-<div class="sec" id="s-about"><div class="sh"><div class="sh-t">ABOUT</div></div><div class="about-wrap"><div><p class="about-p"><strong>Gopala Krishna</strong>, Gopal to most people, is a producer, director and editor in New York, and one of the founders of <strong>Evolve Pictures</strong>. He has an MA in Media Studies from <strong>The New School</strong>.</p><p class="about-p">His short film <strong>Boundaries</strong>, which he wrote, directed, produced and edited, was an <strong>Official Selection at Lighthouse International Film Festival 2025</strong>. It took a very patient cast and one spite-fuelled all-nighter.</p><p class="about-p">In school he worked in the film equipment office, looking after more than <strong>$500K</strong> of gear. These days he runs productions end to end, with the full binder: call sheets, shot lists, schedules and budgets.</p><p class="about-p">The part he likes most is getting a DP, an editor, a sound person and the talent pulling the same way. He takes a project from the first idea to the final export and tries to keep everyone sane in between.</p><div class="chips"><span class="chip">Documentary</span><span class="chip">Branded Content</span><span class="chip">Narrative Film</span><span class="chip">Producing</span><span class="chip">Directing</span><span class="chip">Editing</span><span class="chip">Scriptwriting</span><span class="chip">Production Management</span><span class="chip">DaVinci Resolve</span><span class="chip">Adobe Premiere</span><span class="chip">Photography</span></div></div><div class="stat-grid"><div class="stat-box"><span class="stat-n">4+</span><span class="stat-l">Years in production</span></div><div class="stat-box"><span class="stat-n">MA</span><span class="stat-l">The New School</span></div><div class="stat-box"><span class="stat-n">$500K+</span><span class="stat-l">Gear looked after</span></div><div class="stat-box"><span class="stat-n">LIFF</span><span class="stat-l">Official Selection 2025</span></div></div></div></div>
+<div class="sec" id="s-about"><div class="sh"><h2 class="sh-t">ABOUT</h2></div><div class="about-wrap"><div><p class="about-p"><strong>Gopala Krishna</strong>, Gopal to most people, is a producer, director and editor in New York, and one of the founders of <strong>Evolve Pictures</strong>. He has an MA in Media Studies from <strong>The New School</strong>.</p><p class="about-p">His short film <strong>Boundaries</strong>, which he wrote, directed, produced and edited, was an <strong>Official Selection at Lighthouse International Film Festival 2025</strong>. It took a very patient cast and one spite-fuelled all-nighter.</p><p class="about-p">In school he worked in the film equipment office, looking after more than <strong>$500K</strong> of gear. These days he runs productions end to end, with the full binder: call sheets, shot lists, schedules and budgets.</p><p class="about-p">The part he likes most is getting a DP, an editor, a sound person and the talent pulling the same way. He takes a project from the first idea to the final export and tries to keep everyone sane in between.</p><div class="chips"><span class="chip">Documentary</span><span class="chip">Branded Content</span><span class="chip">Narrative Film</span><span class="chip">Producing</span><span class="chip">Directing</span><span class="chip">Editing</span><span class="chip">Scriptwriting</span><span class="chip">Production Management</span><span class="chip">DaVinci Resolve</span><span class="chip">Adobe Premiere</span><span class="chip">Photography</span></div></div><div class="stat-grid"><div class="stat-box"><span class="stat-n">4+</span><span class="stat-l">Years in production</span></div><div class="stat-box"><span class="stat-n">MA</span><span class="stat-l">The New School</span></div><div class="stat-box"><span class="stat-n">$500K+</span><span class="stat-l">Gear looked after</span></div><div class="stat-box"><span class="stat-n">LIFF</span><span class="stat-l">Official Selection 2025</span></div></div></div></div>
 
-<div class="sec" id="s-contact"><div class="sec-part first" id="work-with-me"><div class="sh"><div class="sh-t">WORK WITH GOPAL</div><div class="sh-s">Documentary · Branded · Narrative</div></div><div class="sh-desc">Gopal takes a project from the first idea to the final export: story, prep, shoot and edit, with one person answerable for all of it.</div><div class="svc-g"><div class="svc"><div class="svc-no">01</div><div class="svc-t">Documentary &amp; Interviews</div><div class="svc-d">Story, field shoots, interviews and edit for short docs and interview series. Recent work: Dr. Philipp Franck’s patient education reels and The Story of a Superfan.</div><div class="svc-tags"><span>Story</span><span>Interviews</span><span>Field Production</span><span>Edit</span></div></div><div class="svc"><div class="svc-no">02</div><div class="svc-t">Branded Content</div><div class="svc-d">Concept, script, shoot and edit for brands with a real story to tell. Recent work: PhysioRX and Bobo’s Crab Shack.</div><div class="svc-tags"><span>Concept &amp; Script</span><span>Direction</span><span>Production</span><span>Edit</span></div></div><div class="svc"><div class="svc-no">03</div><div class="svc-t">Narrative</div><div class="svc-d">Short films from script to festival cut. Boundaries was an Official Selection at Lighthouse International Film Festival 2025.</div><div class="svc-tags"><span>Writing</span><span>Directing</span><span>Producing</span><span>Editing</span></div></div></div></div><div class="sec-part" id="get-in-touch"><div class="sh"><div class="sh-t">GET IN TOUCH</div><div class="sh-s">Open to projects and full-time roles</div></div><div class="sh-desc">Working on something? Send a few lines about it and Gopal will get back to you. Based in New York, happy to work remotely.</div><div class="hire-g"><div class="hire fl"><div class="hire-tp">Freelance · Project Basis</div><div class="hire-ht">HAVE A<br>PROJECT?</div><ul class="hire-ul"><li>Documentary and interview films</li><li>Branded content and campaigns</li><li>Short narrative films</li><li>Scripts and shoot planning</li></ul><a href="mailto:gopalaakkrishna@gmail.com" class="hire-cta cta-r">Start a Project</a></div><div class="hire ft"><div class="hire-tp">Full-Time · Staff Role</div><div class="hire-ht">HIRING A<br>PRODUCER?</div><ul class="hire-ul"><li>Creative producer and director roles</li><li>Production companies and studios</li><li>Story-first branded and documentary teams</li><li>New York based or remote</li></ul><a href="mailto:gopalaakkrishna@gmail.com" class="hire-cta cta-b">Send an Opportunity</a></div></div><div class="c-rows"><div class="c-row"><span class="c-lbl">Email</span><span class="c-val"><a href="mailto:gopalaakkrishna@gmail.com">gopalaakkrishna@gmail.com</a></span></div><div class="c-row"><span class="c-lbl">LinkedIn</span><span class="c-val"><a href="https://linkedin.com/in/gopalakkrishna">linkedin.com/in/gopalakkrishna</a></span></div><div class="c-row"><span class="c-lbl">Instagram</span><span class="c-val"><a href="https://www.instagram.com/gopalakkrishna/">@gopalakkrishna</a></span></div><div class="c-row"><span class="c-lbl">Company</span><span class="c-val"><a href="https://evolvepictures.com" target="_blank" rel="noopener">Evolve Pictures</a></span></div><div class="c-row"><span class="c-lbl">YouTube</span><span class="c-val"><a href="https://www.youtube.com/@Evolvepictures">@Evolvepictures</a></span></div><div class="c-row"><span class="c-lbl">Resume</span><span class="c-val"><a href="#" onclick="event.preventDefault(); play('https://drive.google.com/file/d/1y2p31D4Q6a_RE1qaO7J4vDv6HCYFOSU0/preview', 'Gopala Krishna — Resume', 'doc', 'https://drive.google.com/file/d/1y2p31D4Q6a_RE1qaO7J4vDv6HCYFOSU0/view?usp=drive_link')">View Resume</a></span></div><div class="c-row"><span class="c-lbl">Location</span><span class="c-val" style="color:#fff;font-size:.8rem">New York City, NY <span style="color:var(--tx3);font-size:.7rem">(Open to other cities)</span></span></div></div></div></div>
+<div class="sec" id="s-contact"><div class="sec-part first" id="work-with-me"><div class="sh"><h2 class="sh-t">WORK WITH GOPAL</h2><div class="sh-s">Documentary · Branded · Narrative</div></div><div class="sh-desc">Gopal takes a project from the first idea to the final export: story, prep, shoot and edit, with one person answerable for all of it.</div><div class="svc-g"><div class="svc"><div class="svc-no">01</div><div class="svc-t">Documentary &amp; Interviews</div><div class="svc-d">Story, field shoots, interviews and edit for short docs and interview series. Recent work: Dr. Philipp Franck’s patient education reels and The Story of a Superfan.</div><div class="svc-tags"><span>Story</span><span>Interviews</span><span>Field Production</span><span>Edit</span></div></div><div class="svc"><div class="svc-no">02</div><div class="svc-t">Branded Content</div><div class="svc-d">Concept, script, shoot and edit for brands with a real story to tell. Recent work: PhysioRX and Bobo’s Crab Shack.</div><div class="svc-tags"><span>Concept &amp; Script</span><span>Direction</span><span>Production</span><span>Edit</span></div></div><div class="svc"><div class="svc-no">03</div><div class="svc-t">Narrative</div><div class="svc-d">Short films from script to festival cut. Boundaries was an Official Selection at Lighthouse International Film Festival 2025.</div><div class="svc-tags"><span>Writing</span><span>Directing</span><span>Producing</span><span>Editing</span></div></div></div></div><div class="sec-part" id="get-in-touch"><div class="sh"><h2 class="sh-t">GET IN TOUCH</h2><div class="sh-s">Open to projects and full-time roles</div></div><div class="sh-desc">Working on something? Send a few lines about it and Gopal will get back to you. Based in New York, happy to work remotely.</div><div class="hire-g"><div class="hire fl"><div class="hire-tp">Freelance · Project Basis</div><div class="hire-ht">HAVE A<br>PROJECT?</div><ul class="hire-ul"><li>Documentary and interview films</li><li>Branded content and campaigns</li><li>Short narrative films</li><li>Scripts and shoot planning</li></ul><a href="mailto:gopalaakkrishna@gmail.com" class="hire-cta cta-r">Start a Project</a></div><div class="hire ft"><div class="hire-tp">Full-Time · Staff Role</div><div class="hire-ht">HIRING A<br>PRODUCER?</div><ul class="hire-ul"><li>Creative producer and director roles</li><li>Production companies and studios</li><li>Story-first branded and documentary teams</li><li>New York based or remote</li></ul><a href="mailto:gopalaakkrishna@gmail.com" class="hire-cta cta-b">Send an Opportunity</a></div></div><div class="c-rows"><div class="c-row"><span class="c-lbl">Email</span><span class="c-val"><a href="mailto:gopalaakkrishna@gmail.com">gopalaakkrishna@gmail.com</a></span></div><div class="c-row"><span class="c-lbl">LinkedIn</span><span class="c-val"><a href="https://linkedin.com/in/gopalakkrishna">linkedin.com/in/gopalakkrishna</a></span></div><div class="c-row"><span class="c-lbl">Instagram</span><span class="c-val"><a href="https://www.instagram.com/gopalakkrishna/">@gopalakkrishna</a></span></div><div class="c-row"><span class="c-lbl">Company</span><span class="c-val"><a href="https://evolvepictures.com" target="_blank" rel="noopener">Evolve Pictures</a></span></div><div class="c-row"><span class="c-lbl">YouTube</span><span class="c-val"><a href="https://www.youtube.com/@Evolvepictures">@Evolvepictures</a></span></div><div class="c-row"><span class="c-lbl">Resume</span><span class="c-val"><a href="#" onclick="event.preventDefault(); play('https://drive.google.com/file/d/1y2p31D4Q6a_RE1qaO7J4vDv6HCYFOSU0/preview', 'Gopala Krishna — Resume', 'doc', 'https://drive.google.com/file/d/1y2p31D4Q6a_RE1qaO7J4vDv6HCYFOSU0/view?usp=drive_link')">View Resume</a></span></div><div class="c-row"><span class="c-lbl">Location</span><span class="c-val" style="color:#fff;font-size:.8rem">New York City, NY <span style="color:var(--tx3);font-size:.7rem">(Open to other cities)</span></span></div></div></div></div>
 
 </main>
 
@@ -1865,7 +1882,7 @@ const DOC_GROUPS = {
   scriptBreakdowns: {
     items: [
       {
-        name: "APBITV",
+        name: "The Void",
         preview: "work/docs/view.html?d=breakdowns",
         edit: "work/docs/view.html?d=breakdowns"
       }
@@ -1874,7 +1891,7 @@ const DOC_GROUPS = {
   releaseForms: {
     items: [
       {
-        name: "APBITV",
+        name: "The Void",
         subItems: [
           {
             name: "Crew Release",
